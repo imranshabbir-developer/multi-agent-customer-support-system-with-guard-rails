@@ -161,7 +161,7 @@ Start a refund for ORD-1002.
 ## Project Structure
 
 ```text
-Enterprise-Multi-Agent-Customer-Support-System/
+multi-agent-customer-support-system-with-guard-rails/
 ├── app/
 │   ├── agents/
 │   │   └── workflow.py          # LangGraph graph and agent routing

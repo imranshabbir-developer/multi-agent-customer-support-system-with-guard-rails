@@ -1,6 +1,9 @@
 """Build AWS Bedrock clients from .env settings (no terminal exports needed)."""
+
 import boto3
+
 from app.config import settings
+
 
 def bedrock_runtime_client():
     kwargs = {"region_name": settings.aws_region}

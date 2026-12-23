@@ -36,7 +36,6 @@ FILES = [
 ]
 
 
-
 def main():
     created_dirs = 0
     created_files = 0
@@ -67,8 +66,6 @@ def main():
     print("\nNo extra enterprise_multi_agent folder was created.")
     print("Empty placeholders do not contain the original project code.")
     print("If .env was newly created, add your credentials manually.")
-
-
 
 
 if __name__ == "__main__":
